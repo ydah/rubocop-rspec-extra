@@ -1,4 +1,26 @@
-# Rubocop::Rspec::Extra [![Gem Version](https://badge.fury.io/rb/rubocop-rspec-extra.svg)](https://badge.fury.io/rb/rubocop-rspec-extra) [![CI](https://github.com/ydah/rubocop-rspec-extra/actions/workflows/ci.yml/badge.svg)](https://github.com/ydah/rubocop-rspec-extra/actions/workflows/ci.yml)
+<div align="center">
+
+# Rubocop::Rspec::Extra
+
+<p align="center">
+  <a href="https://rubygems.org/gems/rubocop-rspec-extra"><img src="https://img.shields.io/gem/v/rubocop-rspec-extra?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/rubocop-rspec-extra"><img src="https://img.shields.io/gem/dt/rubocop-rspec-extra?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="rubocop-rspec-extra.gemspec"><img src="https://img.shields.io/badge/Ruby-2.7%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 2.7.0"></a>
+  <a href="https://github.com/ydah/rubocop-rspec-extra/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/rubocop-rspec-extra/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="https://rubygems.org/gems/rubocop-rspec-extra"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/rubocop-rspec-extra/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/rubocop-rspec-extra/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
+  <a href="https://github.com/ydah/rubocop-rspec-extra/issues"><img src="https://img.shields.io/github/issues/ydah/rubocop-rspec-extra?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#contributing">Contributing</a> · <a href="#license">License</a>
+</p>
+
+</div>
 
 A [RuboCop](https://github.com/rubocop/rubocop) extension focused on enforcing RSpec. A place where no one is officially employed, but where useful cops can gather.
 
